@@ -12,8 +12,16 @@ Please
 *  simplified the model with quasi-steady state assumption, please justified the assumptions 
 *  play with the parameters to minic data from fig C
 
+
 # Thinking #
 Recation fomular --> ODE formualr
 
++ pCMC --(k0)--> tetR
++ tetR + Dox --(k1)--> Dimer
++ tetR+ pCMV --(k2)-->  GFP
+
+Hypothesis: 
+  * Dox is uniform distribution in culture.
+  * 
 # Result Analysis #
 
