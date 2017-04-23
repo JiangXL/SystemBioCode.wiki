@@ -15,6 +15,8 @@ Please
 
 # Thinking #
 Recation fomular --> ODE formualr
+Varioution of Cell
+
 
 + pCMC --(k0)--> tetR
 + tetR + Dox --(k1)--> Dimer
