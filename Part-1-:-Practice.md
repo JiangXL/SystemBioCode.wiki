@@ -19,7 +19,9 @@ $$\frac{\mathrm{d} [ES]}{\mathrm{d} t}=k_{-1}[ES]+k_1[E][S]+k_2[ES]$$
 $$ y_(n+1)\approx y_n+\frac{x_{n+1}-x_n}{2}(f_n+f_{n+1})  $$
 ![2nd order Eular ODE Solver](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/2nd%20EluerSolver%20.png)
 ![2nd oder Eular Solver(longtime)](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/2nd%20EluerSolver%20.png)
-**Results: **
+
+** Results: **
+
  * The more step and the more close to reality. By low step, the stimulation is unstable.
  * The longer time and the more steps are need,
  * 2nd order are moer reasonable than 1st order odesolver.
@@ -32,4 +34,12 @@ $\frac{dn}{dt}=k(t)$ . Show the concentration $[X]=\frac{n}{V}$ satisfies
 $$\frac{d[X]}{dt} = k(t)V−\gamma[X]$$
 Discuss the origin of the decay term. 
 
-**c.* In addition to the term derived in (b), there should be an extra term that takes into account the degradation of protein by proteinase, which we can model by the effective reaction X→δφ . Modify the equation in part (b) in include protein degradation.
+**c.** In addition to the term derived in (b), there should be an extra term that takes into account the degradation of protein by proteinase, which we can model by the effective reaction X→δφ . Modify the equation in part (b) in include protein degradation.
+
+_proof:_
+
+* b: 
+$$ V(t)=V_0 2^{\frac{t}{T_d}}=V_0e^{\frac{In2t}{T_d}}=V_0e^{\gamma t} $$
+$$\Rightarrow \gamma=\frac{In2}{T_d}  $$
+
+$$\frac{d[X]}{dt}=\frac{\frac{n}{V}}{dt}=\frac{Vdn}{V^2dt}+\frac{ndV}{V^2dt}=\frac{k(t)}{V}+\frac{nV_0\gamma}{V}=\frac{k(t)}{V}+\gamma[X]$$
