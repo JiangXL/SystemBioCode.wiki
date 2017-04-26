@@ -26,7 +26,10 @@ $$ y_(n+1)\approx y_n+\frac{x_{n+1}-x_n}{2}(f_n+f_{n+1})  $$
 
 # Dilution of protein due to cell growth #
 **a.** A single bacterial cell at time $t=0$ has volume $V_0$. After a time interval $T_d$, the doubling time, the cell grows and divides into two cells, each of volume $V-0$; after another interval $T_d$, there are four cells and so on.
-**b.** Show that the combined volume of cells at time t may be written as $$V(t)=V_0expt(\Gamma t). Find \Gamma in the terms of $T_d$. The protein X is created at some rate k(t), so that the total number of molecules of X satisfies 
-$\frac{dn}{dt} =k(t)$ . Show the concentration $[X]=frac{n}{V}$ satisfies $$frac{d[X]}{dt} = k(t)V−\Gramma[X]$$
+
+**b.** Show that the combined volume of cells at time t may be written as $$V(t)=V_0e^{(\gamma t)}$$ Find \gamma in the terms of $T_d$. The protein X is created at some rate k(t), so that the total number of molecules of X satisfies 
+$\frac{dn}{dt}=k(t)$ . Show the concentration $[X]=\frac{n}{V}$ satisfies 
+$$\frac{d[X]}{dt} = k(t)V−\gamma[X]$$
 Discuss the origin of the decay term. 
-**c.**In addition to the term derived in (b), there should be an extra term that takes into account the degradation of protein by proteinase, which we can model by the effective reaction X→δφ . Modify the equation in part (b) in include protein degradation.
+
+**c.* In addition to the term derived in (b), there should be an extra term that takes into account the degradation of protein by proteinase, which we can model by the effective reaction X→δφ . Modify the equation in part (b) in include protein degradation.
