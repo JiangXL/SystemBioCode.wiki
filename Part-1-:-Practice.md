@@ -34,12 +34,14 @@ $\frac{dn}{dt}=k(t)$ . Show the concentration $[X]=\frac{n}{V}$ satisfies
 $$\frac{d[X]}{dt} = k(t)V−\gamma[X]$$
 Discuss the origin of the decay term. 
 
-**c.** In addition to the term derived in (b), there should be an extra term that takes into account the degradation of protein by proteinase, which we can model by the effective reaction X→δφ . Modify the equation in part (b) in include protein degradation.
+**c.** In addition to the term derived in (b), there should be an extra term that takes into account the degradation of protein by proteinase, which we can model by the effective reaction $X\overset{\delta}{\rightarrow}\varphi$. Modify the equation in part (b) in include protein degradation.
 
 _proof:_
 
-* b: 
+* b : 
 $$ V(t)=V_0 2^{\frac{t}{T_d}}=V_0e^{\frac{In2t}{T_d}}=V_0e^{\gamma t} $$
 $$\Rightarrow \gamma=\frac{In2}{T_d}  $$
 
-$$\frac{d[X]}{dt}=\frac{\frac{n}{V}}{dt}=\frac{Vdn}{V^2dt}+\frac{ndV}{V^2dt}=\frac{k(t)}{V}+\frac{nV_0\gamma}{V}=\frac{k(t)}{V}+\gamma[X]$$
+$$\frac{d[X]}{dt}=\frac{\frac{n}{V}}{dt}=\frac{Vdn}{V^2dt}+\frac{ndV}{V^2dt}=\frac{k(t)}{V}+\frac{nV_0\gamma}{V}=\frac{k(t)}{V}+V_0\gamma[X]$$
+* c : Include degradation
+$$\frac{d[X]}{dt}=\frac{k(t)}{V}+V_0\gamma[X]-\delta$$
