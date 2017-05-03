@@ -7,10 +7,10 @@
 ![Part2](http://hfhub.oss-cn-shenzhen.aliyuncs.com/Part2.png)
 
 Please
- *  write step-by-step reactions; 
- * write ODE equations from reactions; 
-*  simplified the model with quasi-steady state assumption, please justified the assumptions 
-*  play with the parameters to minic data from fig C
+ *  Write step-by-step reactions; 
+ * Write ODE equations from reactions; 
+*  Simplified the model with quasi-steady state assumption, please justified the assumptions 
+*  Play with the parameters to minic data from fig C
 
 
 # Thinking #
@@ -18,8 +18,9 @@ Recation fomular --> ODE formualr
 Varioution of Cell
 
 
-+ pCMC --(k0)--> tetR
-+ tetR + Dox --(k1)--> Dimer
++ $$pCMC \overset{k_0}{\rightarrow} tetR$$
++ $$tetR+ tetR \overset{k_1}{\rightarrow} tetR_2 $$
++ $$ Dox_2 +tetR
 + tetR+ pCMV --(k2)-->  GFP
 
 Hypothesis: 
@@ -27,3 +28,4 @@ Hypothesis:
   * 
 # Result Analysis #
 
+# Reference #
