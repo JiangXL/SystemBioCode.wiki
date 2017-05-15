@@ -11,6 +11,8 @@
 
 为布朗运动。
 
+# Simulate Result
+
 # Refence
 https://zh.wikipedia.org/wiki/%E5%B8%83%E6%9C%97%E8%BF%90%E5%8A%A8
 
