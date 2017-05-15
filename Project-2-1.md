@@ -5,7 +5,13 @@
 单个粒子的布朗运动：粒子之间的碰撞以及与碰撞容器壁视为完美碰撞，即系统总动量、总能量守恒。方向、行程金和单次运动时间分别服从正态分布。
 二维平面里，符合热力学尺度：30个粒子初始均匀分布-->30个粒子运动开始时间服从正态分布 t~N(<t>,sigma1)-->
 
-#Refence
+设2列独立的正随机变量序列![N](https://wikimedia.org/api/rest_v1/media/math/render/svg/d96c73f520497e5440a37f8f283ba93642d1eacb)和![N'](https://wikimedia.org/api/rest_v1/media/math/render/svg/69ff0dfeceb815f0e2fa5a44c310521cab421573)。定义![](https://wikimedia.org/api/rest_v1/media/math/render/svg/46aba99ef6165dcbdaf1acc90a1f876ddd85d5c3)
+
+ ![Brown](https://wikimedia.org/api/rest_v1/media/math/render/svg/dabb31954c6e16c93afc1c9716346e18d1ce0d06)
+
+为布朗运动。
+
+# Refence
 https://zh.wikipedia.org/wiki/%E5%B8%83%E6%9C%97%E8%BF%90%E5%8A%A8
 
 # More
