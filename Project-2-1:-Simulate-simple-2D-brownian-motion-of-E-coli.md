@@ -4,6 +4,7 @@
 # Analysis
 E.coli is a Gram-negative, facultative anaerobic and nonsporulating bacterium. Cells are typically rod-shaped, and are about 2.0 μm long and 0.25–1.0 μm in diameter, with a cell volume of 0.6–0.7μm3[1]
 
+假设E.coli服从布朗运动
 单个粒子的布朗运动：粒子之间的碰撞以及与碰撞容器壁视为完美碰撞，即系统总动量、总能量守恒。方向、行程金和单次运动时间分别服从正态分布。
 二维平面里，符合热力学尺度：30个粒子初始均匀分布-->x,y方向上，30个粒子运动开始时间服从正态分布 t~N(<t>,sigma1)-->
 
