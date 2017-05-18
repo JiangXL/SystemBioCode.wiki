@@ -2,6 +2,8 @@
 * 每个人都要用MATLAB写一个模拟100个以 上的 E.Coli 随机运动的程序，大家一定要互相交流。 
 * 实验观察结果是每秒钟细胞大致运动20-30微米，不要求你们完全按照细菌运动的方式模拟，按照布朗运动的最简单方式模拟 ，假设 E.coli 数目不增长，不分裂。
 # Analysis
+E.coli is a Gram-negative, facultative anaerobic and nonsporulating bacterium. Cells are typically rod-shaped, and are about 2.0 μm long and 0.25–1.0 μm in diameter, with a cell volume of 0.6–0.7μm3[1]
+
 单个粒子的布朗运动：粒子之间的碰撞以及与碰撞容器壁视为完美碰撞，即系统总动量、总能量守恒。方向、行程金和单次运动时间分别服从正态分布。
 二维平面里，符合热力学尺度：30个粒子初始均匀分布-->x,y方向上，30个粒子运动开始时间服从正态分布 t~N(<t>,sigma1)-->
 
@@ -14,7 +16,8 @@
 # Simulate Result
 
 # Refence
-https://zh.wikipedia.org/wiki/%E5%B8%83%E6%9C%97%E8%BF%90%E5%8A%A8
+[1] https://en.wikipedia.org/wiki/Escherichia_coli
+[2] https://zh.wikipedia.org/wiki/%E5%B8%83%E6%9C%97%E8%BF%90%E5%8A%A8
 
 # More
 统计上，粒子的数量复合玻尔兹曼分布。
