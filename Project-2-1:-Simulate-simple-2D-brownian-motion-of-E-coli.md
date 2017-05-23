@@ -14,6 +14,12 @@ E.coli is a Gram-negative, facultative anaerobic and nonsporulating bacterium. C
 
 为布朗运动。
 
+建模要简洁，才能突出重点
+
+Figure:
+ 1. Space distrubtion in round with size(10cm)， all the paritcal at a moment t0, one partical during the time in the space. 
+ 2.  
+
 # Simulate Result
 
 # Refence
