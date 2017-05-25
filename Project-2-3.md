@@ -1,5 +1,15 @@
 # Requirement
-Image processing and tracking of all the cells in the given E coli movie (1.6GB video files) using u-track 2.0; and perform data analysis. For the video: 1 pixel=0.65 mu m, 1 frame=0.1 second.
+Image processing and tracking of all the cells in the given _E.coli_ movie (1.6GB video files) using u-track 2.0; and perform data analysis. For the video: 1 pixel=0.65 mu m, 1 frame=0.1 second.
 
-# Analysis
-We will use the u-track to track the cell.
+# Analysis & Procedure
+First, The video is divided to 999 frame tiff files using [ImageJ 1.51j8](http://imagej.nih.gov/ij) (N0.456 frame is broken) 
+We will use the [u-track2.2.1](http://www.utsouthwestern.edu/labs/danuser/software/) to track the cell.
+ ## Detection
+Single-Particles --> Gaussian Mixture-model Fitting(2pixle) -->
+
+Point 
+## Tracking
+Then track the particles
+## Visualization
+Finally, 
+
