@@ -14,3 +14,6 @@ Then track the particles
 ## Visualization
 Finally, 
 
+# Reference & Reading List
+1. http://www.ruanyifeng.com/blog/2012/11/gaussian_blur.html
+
