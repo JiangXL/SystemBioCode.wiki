@@ -10,6 +10,7 @@ Single-Particles --> Gaussian Mixture-model Fitting(2pixle) -->
 Point 
 ## Tracking
 Then track the particles
+![GapLengthHistogram](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Gaplengthhistogram.png)
 ## Visualization
 Finally, 
 
