@@ -15,6 +15,8 @@ Then track the particles
 Finally, 
 ![A projection of the track of a wildtype E. coli obtained with a microscope which automatically follows its motion in three dimensions.](http://www.rowland.harvard.edu/labs/bacteria/images/Ecolitrack.jpg)[2]
 
+![Dozens of bacteria can be tracked simultaneously across a field of view spanning hundreds of micrometers in all 3 dimensions.](http://www.tautelab.org/uploads/7/7/9/2/77928090/aw405-mc-0606-trackvideo-first20s-smaller-cropped_orig.gif)
 # Reference & Reading List
 1. http://www.ruanyifeng.com/blog/2012/11/gaussian_blur.html
 2. http://www.rowland.harvard.edu/labs/bacteria/index.php
+3. http://www.tautelab.org/research.html
