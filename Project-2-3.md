@@ -13,7 +13,8 @@ Then track the particles
 ![GapLengthHistogram](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Gaplengthhistogram.png)
 ## Visualization
 Finally, 
+![A projection of the track of a wildtype E. coli obtained with a microscope which automatically follows its motion in three dimensions.](http://www.rowland.harvard.edu/labs/bacteria/images/Ecolitrack.jpg)[2]
 
 # Reference & Reading List
 1. http://www.ruanyifeng.com/blog/2012/11/gaussian_blur.html
-
+2. http://www.rowland.harvard.edu/labs/bacteria/index.php
