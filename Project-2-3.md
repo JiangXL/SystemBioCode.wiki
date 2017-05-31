@@ -10,6 +10,7 @@ Single-Particles --> Gaussian Mixture-model Fitting(2pixle) -->
 Points 
 ## Tracking
 Then track the particles
+![Single_E.Coli](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Sample_E.Coli_Track.png)
 ![GapLengthHistogram](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Gaplengthhistogram.png)
 ## Visualization
 Finally, 
