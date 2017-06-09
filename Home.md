@@ -1,1 +1,1 @@
-Welcome to the SystemBioCode wiki!
+Welcome to the System Biology wiki!
