@@ -1,6 +1,5 @@
 # Requirement
-
-* 假设chemoattractant在x方向有一个均匀的梯度，重新用MATLAB写一个模拟100个以上的//E.Coli//在chemoattractant梯度下细胞运动的程序，大家定要互相交流。 
+* 假设chemoattractant在x方向有一个均匀的梯度，重新用MATLAB写一个模拟100个以上的 _E.Coli_ 在chemoattractant梯度下细胞运动的程序，大家定要互相交流。 
 * 对每个细胞的离它的出发点的距离随时间变化进行分析包括距离和距离平方，并对所有细胞进行平均，在x和y方向分别进行分析，描述并解释结果。
 
 # Analysis

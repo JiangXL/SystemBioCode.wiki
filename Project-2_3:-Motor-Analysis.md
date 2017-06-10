@@ -4,7 +4,7 @@ Image processing and tracking of all the cells in the given *E.coli* movie (1.6G
 First, The video is divided to 999 frame tiff files using [ImageJ 1.51j8](http://imagej.nih.gov/ij) (N0.456 frame is broken in origin video). We use the [u-track2.2.1](http://www.utsouthwestern.edu/labs/danuser/software/) to track the cell by method of Single-Particles and Gaussian Mixture-model Fitting .We can found that some break exist in a complete trajectory in all 3183 tracks.
 ![Single_E.Coli](https://github.com/JiangXL/SystemBioCode/raw/master/Projecting/Single_E.Coli_Track.png)  
 ![GapLengthHistogram](https://github.com/JiangXL/SystemBioCode/raw/master/Projecting/GapLengthHistogram.png)
-For a sigle bacteria, we should get the following result.But we find that here are some much noise in our data. Anyway, result suggested that higher speed in the end which is more smooth.
+For a sigle bacteria, we should get the following result.But we find that here are some much noise in our data. Anyway, result suggested that higher speed in the end which is more smooth.(Code: [Prj2_3.m](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Prj2_3.m))
 ![Speedchange_ref](https://github.com/JiangXL/SystemBioCode/raw/master/Projecting/Speedchange_ref.png)
 ![SingleSpeed](https://github.com/JiangXL/SystemBioCode/raw/master/Projecting/SingleSpeed.png)
 Following is a sample from Rowland Lab in Harvard.
@@ -12,7 +12,8 @@ Following is a sample from Rowland Lab in Harvard.
 ![Dozens of bacteria can be tracked simultaneously across a field of view spanning hundreds of micrometers in all 3 dimensions.](http://www.tautelab.org/uploads/7/7/9/2/77928090/aw405-mc-0606-trackvideo-first20s-smaller-cropped_orig.gif)
 
 # Conlusion
-General, we should get the following result, but we dont't success to calculate and get a wrong result.
+General, we should get the following result, but we dont't success to calculate and get a wrong result.( [Code:Prj2_3_2](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Prj2_3_2.m) )
+
 In y-axis:
 $$ {\overline{Y(t)}^2}'=c_1 $$
 $$ \overline{Y(t)} \approx 0 $$
