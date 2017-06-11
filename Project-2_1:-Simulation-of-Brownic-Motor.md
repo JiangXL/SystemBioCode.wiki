@@ -1,8 +1,8 @@
-# Requirement
+# Project2.1:Requirement
 * 每个人都要用MATLAB写一个模拟100个以 上的 E.Coli 随机运动的程序，大家一定要互相交流。 
 * 实验观察结果是每秒钟细胞大致运动20-30微米，不要求你们完全按照细菌运动的方式模拟，按照布朗运动的最简单方式模拟 ，假设 E.coli 数目不增长，不分裂
 
-# Analysis ([code](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Prj2_1and2.m))
+# Analysis ([Prj2_1and2](https://github.com/JiangXL/SystemBioCode/blob/master/Projecting/Prj2_1and2.m))
 _E.Coli_ is a Gram-negative, facultative anaerobic and nonsporulating bacterium. Cells are typically rod-shaped, and are about 2.0 $μm$ long and 0.25–1.0 $μm$ in diameter, with a cell volume of 0.6–$0.7μm^3$[1]. The thin straight filaments of bacteria calle pili, that enable it to attach to specific substrate, and thicker longer helical filaments, called flagella, that enable it to swim.
 
 Typically, _E.Coli_ can tumble and swim in aqueous media. We define that the smooth segments of this random walk are called "run", and the erratic intervals are called "tumbles". Some esearch found that, run intervals are distributed exponentially, with short intervals are more probable. The mean of run intervals is about 1 second, varying somewhat from cell to cell, but the lengths of successive intervals are not correlated. It is reasonable, because  exponential distribution is memoryless. Tumble intervals also are 0distributed exponentially, with a mean of about 0.1s, but the value is the same from cell to cell.[2]
@@ -29,6 +29,7 @@ $$ D = \frac{d\overline{{X(t)}^2}}{2dt}\approx\frac{d\overline{{Y(t)}^2}}{2dt}\a
 It also suggests random walk of bacteria. Brownian motion also can be modeled by bionomal distrubution.[4]
 
 Above algorithm trouble in time. Because we do cycle to calculate the run time and tumbles time by normal distribution or exponential distribution in every frame. We are recalculate the time in constant time step! But fortunatly, it work at end, where some stastical priciple work.
+
 # Conclusion
 Both normal distribution and exponential show similar result to simulate the random walk of _E.Coli_. Exponential distribution seem to represent more direct meant of biology. The big confusion is what do probility mean in total process. And it seem that $Var(X(t)) \propto t$ if $E(X(t))\approx 0$. So more argument should be pushed. We should be very carefully to deal with statistics, or result may don't make sence totally!
 
@@ -38,4 +39,3 @@ Both normal distribution and exponential show similar result to simulate the ran
 3. _E.Coli_ in Motion, p35. Howar C.Berg(2003).
 4.  Random walk models in biology, E.A.Codling et al.(2008)
 5.  http://staff.ustc.edu.cn/~yjdeng/TSP2016/ppt/C11.pdf
-6.  
