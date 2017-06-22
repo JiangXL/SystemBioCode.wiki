@@ -7,5 +7,6 @@ Howard C.Berg inserted one of Adler's capillary tubes through the side wall of a
         
 Frist, we try to low the frequency of tumble in hill function to sence to chemoattractant. $ \theta=\frac{K_d}{K_d+C^n}$. But it similar with prat1.
 
-# Reference
+# Reference and Reading List
 1. _E.Coli_ in Motion, p33. Howar C.Berg(2003).
+2. http://dufour.mmg.msu.edu/research.html (Nice reference)
