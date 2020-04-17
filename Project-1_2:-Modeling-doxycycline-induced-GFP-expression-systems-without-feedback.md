@@ -12,12 +12,15 @@ Please
  *  play with the parameters to minic data from fig C
  
 # Analysis
-Recation fomular --> ODE formualr
+Reaction formula --> ODE formal
 Varioution of Cell
-+ pCMC --(k0)--> tetR
-+ tetR + Dox --(k1)--> Dimer
-+ tetR+ pCMV --(k2)-->  GFP
++ pCMC --(k0)--> tetR   ~~~~~~~~~~~~~~~~~[1]
++ tetR + tetR --(k1)--> tetR2(Dimer)~~~~~[2]
++ tetR2+ Dox --(k2)-->  tetR2*Dox ~~~~~~~[3]
+
+
 Hypothesis: 
+
   * Dox is uniform distribution in culture.
   
 # Result Analysis
