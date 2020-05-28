@@ -1,4 +1,4 @@
-# Project2_3: Requirement
+# Requirement
 Image processing and tracking of all the cells in the given *E.coli* movie (1.6GB video files) using u-track 2.0; and perform data analysis. For the video: 1 pixel=0.65 $ \mu m$, 1 frame=0.1 second.
 # Analysis & Procedure
 First, The video is divided to 999 frame tiff files using [ImageJ 1.51j8](http://imagej.nih.gov/ij) (N0.456 frame is broken in origin video). We use the [u-track2.2.1](http://www.utsouthwestern.edu/labs/danuser/software/) to track the cell by method of Single-Particles and Gaussian Mixture-model Fitting .We can found that some break exist in a complete trajectory in all 3183 tracks.
